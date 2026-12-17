@@ -29,7 +29,6 @@ Le but est de permettre la communication entre ces deux modules en mode point à
 2. **Mise à jour du firmware** :
    - Allez dans l’onglet **Configuration Modem**.
    - Cliquez sur **Update** pour mettre à jour le firmware.
-   - Sélectionnez le firmware correspondant au **Coordinateur API** ou **Coordinateur AT**, selon vos besoins.
 
 3. **Paramètres principaux** :
    - **CH (Channel)** : Définit le canal radio (valeurs possibles : 0x0B à 0x1A). Exemple : 0x0C. Assurez-vous que le Routeur utilise le même canal.
